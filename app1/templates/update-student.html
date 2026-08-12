@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}update Student{% endblock title %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/create-student.css' %}">
+{% endblock extra_css %}
+
+{% block content %}
+<div class="main-container">
+    <h1>Update a Student Record</h1>
+    
+    <div class="form-container">
+        <form method="POST">
+            {% csrf_token %}
+            
+            <div class="field-card">
+                <label for="">Name</label>
+                <input type="text" name="name" value="{{ student.name }}">
+            </div>
+            
+            <div class="field-card">
+                <label for="">Roll No</label>
+                <input type="number" name="roll_no" value="{{ student.roll_no }}">
+            </div>
+            
+            <div class="field-card">
+                <label for="">Marks</label>
+                <input type="text" name="marks" value="{{ student.obtained_marks }}">
+            </div>
+            
+            <div class="field-card">
+                <label for="">Address</label>
+                <input type="text" name="adress" value="{{ student.address }}">
+            </div>
+            
+            <div class="field-card">
+                <label for="course">Course</label>
+                <select name="course" id="course">
+                    <option value="PFS" {% if student.course == 'PFS' %}selected{% endif %}>Python Full Stack</option>
+                    <option value="JFS" {% if student.course == 'JFS' %}selected{% endif %}>Java Full Stack</option>
+                    <option value="MERN" {% if student.course == 'MERN' %}selected{% endif %}>Mern Stack</option>
+                    <option value="DA" {% if student.course == 'DA' %}selected{% endif %}>Data Analysis</option>
+                    <option value="DS" {% if student.course == 'DS' %}selected{% endif %}>Data Science</option>
+                </select>
+            </div>
+            
+            <button type="submit">Update</button>
+        </form>
+    </div>
+</div>
+{% endblock content %}

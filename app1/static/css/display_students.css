@@ -1,0 +1,57 @@
+.main-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    gap: 20px;
+}
+
+.main-container h1{
+    background-color: rgb(12, 12, 73);
+    color: aliceblue;
+}
+
+.Create{
+    height: 33px;
+    border: none;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    background-color: rgb(31, 54, 228);
+    color: whitesmoke;
+}
+
+.table-container{
+    border: 1px solid black;
+    padding: 20px;
+
+}
+
+.table-container th,td {
+    border: 1px solid black;
+     padding: 20px;
+}
+
+.table-container a{  
+    height: 33px;
+    width: 80px;
+    border: none;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    background-color: rgb(228, 31, 31);
+    color: whitesmoke;
+}
+
+.table-container a:nth-child(2){  
+    height: 33px;
+    width: 80px;
+    border: none;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    background-color: rgb(33, 3, 3);
+    color: whitesmoke;
+}
+

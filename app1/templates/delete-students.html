@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Delete{% endblock title %}
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/delete-student.css' %}">
+{% endblock extra_css %}
+
+{% block content%} 
+
+    <div class="delete_students">
+        <h1>Are Your Sure You Want To  Delete {{ student.name }}'s Records ?</h1>
+        <form method="POST">
+            <button type="submit">Confirm</button>
+            <a href="{% url 'display' %}">Cancle</a>
+        </form>
+    </div>
+
+{% endblock content %}

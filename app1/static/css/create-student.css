@@ -1,0 +1,35 @@
+.main-container{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.form-container{
+    display: flex;
+    line-height: 1.5;
+    justify-content: center;
+    border: 1px solid black;
+    padding: 20px;
+    font-size:25px;
+}
+
+button{
+    font-size: 18px;
+    border: none;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    background-color: rgb(228, 31, 31);
+    color: whitesmoke;
+}
+
+input{
+    height: 28px;
+    font-size: 18px;
+}
+select{
+    height: 30px;
+}

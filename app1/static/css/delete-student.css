@@ -1,0 +1,26 @@
+.delete_students{
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+button{
+    font-size: 18px;
+    border: none;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    background-color: rgb(228, 31, 31);
+    color: whitesmoke;
+}
+.delete_students a{
+    font-size: 18px;
+    border: none;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    background-color: rgb(37, 3, 3);
+    color: whitesmoke;
+}
